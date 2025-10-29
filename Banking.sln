@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.30104.148
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Banking", "Banking\Banking.csproj", "{47F1DDD2-CCFC-499C-9691-5575D0ADE303}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "AddBanker", "AddBanker\AddBanker.csproj", "{91E7F437-B40B-44E3-937D-935654101EB5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankingTest", "BankingTest\BankingTest.csproj", "{C890271E-DE5C-4579-B6D9-BDA373B8B5E9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{47F1DDD2-CCFC-499C-9691-5575D0ADE303}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{47F1DDD2-CCFC-499C-9691-5575D0ADE303}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{47F1DDD2-CCFC-499C-9691-5575D0ADE303}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{47F1DDD2-CCFC-499C-9691-5575D0ADE303}.Release|Any CPU.Build.0 = Release|Any CPU
+		{91E7F437-B40B-44E3-937D-935654101EB5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{91E7F437-B40B-44E3-937D-935654101EB5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{91E7F437-B40B-44E3-937D-935654101EB5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{91E7F437-B40B-44E3-937D-935654101EB5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C890271E-DE5C-4579-B6D9-BDA373B8B5E9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C890271E-DE5C-4579-B6D9-BDA373B8B5E9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C890271E-DE5C-4579-B6D9-BDA373B8B5E9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C890271E-DE5C-4579-B6D9-BDA373B8B5E9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1FF04B2B-872C-48D4-BF5C-0042A9344460}
+	EndGlobalSection
+EndGlobal
